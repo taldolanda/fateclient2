@@ -1,0 +1,7 @@
+{
+  "package": "com.fateclient.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.7",
+  "refmap": "mixins.fateclient.refmap.json",
+  "client": ["MixinEntityRenderer", "MixinTileEntityRendererDispatcher", "MixinGuiIngame", "MixinGuiNewChat", "MixinRenderManager", "MixinEffectRenderer", "MixinItemRenderer", "MixinLayerArmorBase", "MixinTextureMap", "MixinRenderItem", "MixinArmorGlint"]
+}

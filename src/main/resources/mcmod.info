@@ -1,0 +1,8 @@
+[{
+  "modid": "fateclient",
+  "name": "Fate Client",
+  "description": "PvP client para 1.8.9",
+  "version": "1.0.0",
+  "mcversion": "1.8.9",
+  "logoFile": "assets/fateclient/textures/logo.png"
+}]
